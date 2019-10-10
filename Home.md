@@ -1,0 +1,1 @@
+Slides: [https://www.slideshare.net/bbaassssiiee/docker-build-with-ansible](https://www.slideshare.net/bbaassssiiee/docker-build-with-ansible)
